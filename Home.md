@@ -2,7 +2,7 @@ This wiki is meant to contain various content related to troubleshooting common 
 
 Class # | Thinkcspy Chapters | Topics | Learning Objectives
 --------|--------------------|--------|---------------------
-1 | 1, 2 | About programming, data and variables | [Class 1 Objectives](Class-1-Learning-Objectives)
+1 | 1, 2 | About programming, data and variables | [Chapter 1 Objectives](Chapter-1-Learning-Objectives) <br> [Chapter 2 Objectives](Chapter-2-Learning-Objectives)
 2 | 3, 4 | Debugging, modules, for loops | [Class 2 Objectives](Class-2-Learning-Objectives)
 3 | 5 | Functions | [Class 3 Objectives](Class-3-Learning-Objectives)
 4 | 6, 7 | Conditionals, iteration | [Class 4 Objectives](Class-4-Learning-Objectives)
