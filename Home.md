@@ -1,4 +1,4 @@
-This wiki is meant to contain various content related to troubleshooting common issues encountered while working through Unit 1 of the LC101 curriculum. These should primarily related to the *content* of Unit 1 as laid out in LaunchCode's fork of [How to Think Like a Computer Scientist - Learning Python](https://runestone.launchcode.org/runestone/static/thinkcspy/index.html).
+This wiki is meant to contain various content related to Unit 1 of the LC101 curriculum. These should primarily related to the *content* of Unit 1 as laid out in LaunchCode's fork of [How to Think Like a Computer Scientist - Learning Python](https://runestone.launchcode.org/runestone/static/thinkcspy/index.html).
 
 Class # | Thinkcspy Chapters | Topics | Learning Objectives
 --------|--------------------|--------|---------------------
