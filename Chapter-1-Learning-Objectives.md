@@ -1,4 +1,4 @@
-## By the end of this class students will be able to:
+## By the end of this chapter students will be able to:
 
 * Explain what a value is
 * Explain what a data type is
