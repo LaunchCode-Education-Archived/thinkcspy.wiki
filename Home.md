@@ -3,7 +3,7 @@ This wiki is meant to contain various content related to Unit 1 of the LC101 cur
 Class # | Thinkcspy Chapters | Topics | Learning Objectives
 --------|--------------------|--------|---------------------
 1 | 1, 2 | About programming, data and variables | [Chapter 1](Chapter-1-Learning-Objectives) <br> [Chapter 2](Chapter-2-Learning-Objectives)
-2 | 3, 4 | Debugging, modules, for loops | [Class 2 Objectives](Class-2-Learning-Objectives)
+2 | 3, 4 | Debugging, modules, for loops | [Chapter 3](Chapter-3-Learning-Objectives) <br> [Chapter 4](Chapter-4-Learning-Objectives)
 3 | 5 | Functions | [Class 3 Objectives](Class-3-Learning-Objectives)
 4 | 6, 7 | Conditionals, iteration | [Class 4 Objectives](Class-4-Learning-Objectives)
 5 | 8 | Strings | [Class 5 Objectives](Class-5-Learning-Objectives)
