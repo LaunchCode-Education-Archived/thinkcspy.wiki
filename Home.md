@@ -8,7 +8,7 @@ Class # | Thinkcspy Chapters | Topics | Learning Objectives
 4 | 6 | Conditionals, iteration | [Chapter 6](Chapter-6-Learning-Objectives)
 5 | 7 | Exceptions | [Chapter 7](Chapter-7-Learning-Objectives)
 6 | 8 | While Loops | [Chapter 8](Chapter-8-Learning-Objectives)
-7 | 10 | Lists | [Class 7 Objectives](Class-7-Learning-Objectives)
+7 | 10 | Strings | [Chapter 9](Chapter-9-Learning-Objectives)
 8 | 11 | Lists, continued | [Class 8 Objectives](Class-8-Learning-Objectives)
 9 | 12 | Dictionaries | [Class 9 Objectives](Class-9-Learning-Objectives)
 10 | 13 | Classes and objects | [Class 10 Objectives](Class-10-Learning-Objectives)
