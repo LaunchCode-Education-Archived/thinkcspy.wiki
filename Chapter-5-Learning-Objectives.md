@@ -1,8 +1,6 @@
 ## By the end of this class students will be able to:
 
-### Functions
-
-* Explain what is a function.
+* Explain what a function is
 * Write a function with many parameters.
 * Explain what a return statement does.
 * Describe what is scope and explain it with an example.
