@@ -1,7 +1,7 @@
 ## By the end of this class students will be able to:
 
 * Explain what a function is
-* Write a function with many parameters
+* Write a function with multiple parameters
 * Do a function call/function invocation
 * Explain what a return statement does
 * Explain what a local variable and what a global variable is
