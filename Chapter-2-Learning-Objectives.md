@@ -8,6 +8,17 @@
 * Assign and reassign values to a variable
 * Calculate the value of expressions using order of operations
 
+* Explain what a value (object) is
+* Classify and use different datatypes
+* Write and print examples of data types
+* Convert argument types using conversion functions `int`, `float`, and `str`
+* Explain what a variable is
+* Create an assignment statement using the assignment token `=`
+* Identify types of variables
+* Write program to print variable types
+* Know how to write legal variable names
+* Explain what a statement is and what is its role in Python 
+* Explain what it means to evaluate an expression
 * Evaluate expressions using operator tokens `+`, `-`, `/`, `//`, `*`, `**`
 * Explain what modulus does
 * Evaluate a mathematical expression using the modulus operator
