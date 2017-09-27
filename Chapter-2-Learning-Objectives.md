@@ -6,8 +6,7 @@
 * Convert argument types using conversion functions `int`, `float`, and `str`
 * Explain what a variable is
 * Create an assignment statement using the assignment token `=`
-* Identify types of variables
-* Write program to print variable types
+* Print variable types
 * Know how to write legal variable names
 * Explain what a statement is and what its role in Python is 
 * Explain what it means to evaluate an expression
