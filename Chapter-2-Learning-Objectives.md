@@ -9,7 +9,7 @@
 * Identify types of variables
 * Write program to print variable types
 * Know how to write legal variable names
-* Explain what a statement is and what is its role in Python 
+* Explain what a statement is and what its role in Python is 
 * Explain what it means to evaluate an expression
 * Evaluate expressions using operator tokens `+`, `-`, `/`, `//`, `*`, `**`
 * Explain what modulus does
