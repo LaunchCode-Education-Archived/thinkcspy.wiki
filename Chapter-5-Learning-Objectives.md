@@ -2,7 +2,7 @@
 
 * Explain what a function is
 * Write a function with multiple parameters
-* Do a function call/function invocation
+* Write a function call/function invocation
 * Explain what a return statement does
 * Explain what a local variable and what a global variable is
 * Describe what is scope and explain it with an example
