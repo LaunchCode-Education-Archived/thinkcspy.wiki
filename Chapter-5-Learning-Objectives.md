@@ -5,7 +5,7 @@
 * Write a function call/function invocation
 * Explain what a return statement does
 * Explain what a local variable and what a global variable is
-* Describe what is scope and explain it with an example
+* Describe and give an example of scope
 * Explain what a shadow is in regards to local and global variables
 * Use the accumulator pattern and an accumulator variable in a problem
 * Write a function that calls upon another function
