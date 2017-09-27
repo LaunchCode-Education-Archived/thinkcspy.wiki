@@ -8,6 +8,8 @@
 * Assign and reassign values to a variable
 * Calculate the value of expressions using order of operations
 
+
+* Use the `input` built-in function to prompt a user for input
 * Evaluate an expression using the rules of precedence for the order of operations 
 * Explain reassignment for a variable
 * Draw a diagram representing variable reassignment
