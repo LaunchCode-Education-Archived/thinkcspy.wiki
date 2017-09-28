@@ -6,7 +6,7 @@ Class # | Thinkcspy Chapters | Topics | Learning Objectives
 2 | 4 | Debugging, modules, for loops | [Chapter 4](Chapter-4-Learning-Objectives)
 3 | 5 | Functions | [Chapter 5](Chapter-5-Learning-Objectives)
 4 | 6 | Conditionals, Iteration | [Chapter 6](Chapter-6-Learning-Objectives)
-5 | 7 | Exceptions | [Chapter 7](Chapter-7-Learning-Objectives)
+5 | 7 | Exceptions and Problem Solving| [Chapter 7](Chapter-7-Learning-Objectives)
 6 | 8 | While Loops | [Chapter 8](Chapter-8-Learning-Objectives)
 7 | 9 | Strings | [Chapter 9](Chapter-9-Learning-Objectives)
 8 | 10 | Lists | [Chapter 10](Chapter-10-Learning-Objectives)
