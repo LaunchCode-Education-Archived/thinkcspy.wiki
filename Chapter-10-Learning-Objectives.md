@@ -20,7 +20,7 @@
 * Implement a function that produces a list of items (using the accumulator style)
 * Explain what list comprehension is
 * Create an example of how to access an element from nested lists
-* Explain how the string `split` method works
+* Explain how the string methods `split` and `join` work
 * Explain what is a tuple and how they differ from lists
 * Explain how tuple assignment works
 * Create and implement a function that produces a tuple
