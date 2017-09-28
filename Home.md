@@ -14,4 +14,3 @@ Class # | Thinkcspy Chapters | Topics | Learning Objectives
 10 | 12 | Dictionaries and Tuples | [Chapter 11](Chapter-11-Learning-Objectives)
 11 | 12 | Classes and Objects | [Chapter 12](Chapter-12-Learning-Objectives)
 12 | 13 | Classes and Objects, Inheritance cont | [Chapter 13](Chapter-13-Learning-Objectives)
-13 | None | n/a | [Class 12 Objectives](Class-12-Learning-Objectives)
