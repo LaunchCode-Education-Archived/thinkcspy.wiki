@@ -8,3 +8,6 @@
 * Modify individual elements of a dictionary
 * Loop through the elements of a dictionary
 * Use dictionary methods such as `keys()`, `values()`, and `get()`
+* Explain what is a tuple and how they differ from lists
+* Explain how tuple assignment works
+* Create and implement a function that produces a tuple
