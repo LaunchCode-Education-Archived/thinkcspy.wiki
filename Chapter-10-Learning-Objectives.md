@@ -16,7 +16,7 @@
 * Explain what it means to `append` an item to a list
 * Write a program that traverses through a list using iteration
 * Explain how lists are sent as arguments (passing by reference vs passing by value)
-* Explain what a pure function is.
+* Explain what a pure function is
 * Implement a function that produces a list of items (using the accumulator style)
 * Explain what list comprehension is
 * Create an example of how to access an element from nested lists
