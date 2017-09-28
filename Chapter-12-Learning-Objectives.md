@@ -1,4 +1,4 @@
-# By the end of this chapter, students will be able to:
+## By the end of this chapter, students will be able to:
 
 * Explain what an object is
 * Explain what an object consists of, what it contains
