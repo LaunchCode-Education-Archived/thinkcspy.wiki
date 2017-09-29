@@ -12,6 +12,7 @@
 * Explain what it means to evaluate an expression
 * Evaluate expressions using operator tokens `+`, `-`, `/`, `//`, `*`, `**`
 * Explain what modulus does
+* Evaluate an expression using the modulus operator `%`
 * Evaluate a mathematical expression using the modulus operator
 * Use the `input` built-in function to prompt a user for input
 * Evaluate an expression using the rules of precedence for the order of operations 
