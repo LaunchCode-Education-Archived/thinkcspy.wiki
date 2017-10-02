@@ -2,10 +2,12 @@
 
 ## Conditionals
 
-* Describe what is a boolean.
-* Describe what are logical operators.
-* Describe the order of precedence with logical operators
-* Write an `if` statement with an `else` clause.
+* Explain what a boolean is
+* Explain what logical operators are
+* Write expressions using logical operators `and`, `or`, and `not`
+* Know the precedence of operators including logical operators
+* Write an `if` statement with an `else` clause
+* Give an example of a nested conditional
 * Write a (nested) `if` statement with an `elif` clause.
 * Reduce a boolean function to a boolean expression.
 
