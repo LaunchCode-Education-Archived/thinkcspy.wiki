@@ -8,8 +8,8 @@
 * Know the precedence of operators including logical operators
 * Write an `if` statement with an `else` clause
 * Give an example of a nested conditional
-* Write a (nested) `if` statement with an `elif` clause.
-* Reduce a boolean function to a boolean expression.
+* Write a conditional using `if` statement and an `elif` clause
+* Write a boolean function which returns a boolean value
 
 
 ### More About Iteration
