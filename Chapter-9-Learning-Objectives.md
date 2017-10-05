@@ -4,7 +4,7 @@
 * Explain what is string concatenation and how to perform it in Python
 * Explain what is string repetition and how to perform it in Python
 * Explain how to index into a string
-* Describe some of the methods we can perform on strings.
+* Describe some of the methods we can perform on strings
 * Explain how the len function works
 * Explain how the slice operator works
 * Explain what are ordinal values in strings
