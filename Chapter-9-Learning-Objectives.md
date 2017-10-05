@@ -10,3 +10,4 @@
 * Explain what are ordinal values in strings
 * Explain the meaning of lexographical order
 * Explain what it means for strings to be immutable
+* Traverse a string using a for/while loop
