@@ -5,7 +5,8 @@
 * Explain what is string repetition and how to perform it in Python.
 * Explain how to index into a string.
 * Describe some of the methods we can perform on strings.
-* Explain how the len function works.
-* Explain how the slice operator works.
-* Explain what are ordinal values in strings. (How does this apply to Lexicographical Order?)
+* Explain how the len function works
+* Explain how the slice operator works
+* Explain what are ordinal values in strings
+* Explain the meaning of lexographical order
 * Explain what it means for strings to be immutable
