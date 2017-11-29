@@ -1,7 +1,7 @@
 ## By the end of this chapter students will be able to:
 
 * Explain what a value (object) is
-* Classify and use different datatypes
+* Classify and use different data types
 * Write and print examples of data types
 * Convert argument types using conversion functions `int`, `float`, and `str`
 * Explain what a variable is
