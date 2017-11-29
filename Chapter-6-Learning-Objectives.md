@@ -19,4 +19,4 @@
 * Explain what is an infinite loop.
 * Explain how an image is stored digitally.
 * Explain how color is modeled on a computer.
-* Write an program that processes an image.
+* Write a program that processes an image.
